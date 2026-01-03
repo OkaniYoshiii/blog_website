@@ -21,6 +21,8 @@ var writeTimeout = flag.Int("writetimeout", 3000, "The maximum duration in milli
 var idleTimeout = time.Millisecond * 100
 
 func main() {
+	flag.Parse()
+
 	config, err := config.Load()
 	if err != nil {
 		log.Fatal(err)
